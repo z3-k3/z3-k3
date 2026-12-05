@@ -1,10 +1,5 @@
-# hey, I'm Zeke 👋
+# Zeke
 
-Indie developer building things for the web and beyond.
+Indie developer with 3+ years of experience.
 
-- 3+ years of development experience
-- Full-stack development, scripting & UI
-- Currently building independent projects
-- Always experimenting with new technologies
-
-**Building things worth using.**
+Mostly building things with code, from games to web projects.
